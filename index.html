@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>عطور عبيدة - 3OBAYDA PERFUME | الفخامة التي تترك أثراً</title>
+    
+    <!-- حماية الموقع -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com https://cdnjs.cloudflare.com https://i.postimg.cc https://placehold.co; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data:; media-src 'self' https:; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com">
+    
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="عطور عبيدة - 3OBAYDA PERFUME - تشكيلة فاخرة من أرقى العطور الرجالية والنسائية.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" 
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+          crossorigin="anonymous" 
+          referrerpolicy="no-referrer">
+    
+    <style>
+        /* ========== تنسيقات عامة ========== */
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #050505;
+            color: #f3f3f3;
+            overflow-x: hidden;
+            position: relative;
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .font-classic {
+            font-family: 'Amiri', serif;
+        }
+
+        /* نصوص ذهبية فاخرة مع تدرج مثل الصورة المرفقة */
+        .gold-text {
+            background: linear-gradient(135deg, #F9E7B3 0%, #D4AF37 40%, #C59B27 70%, #F9E7B3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            letter-spacing: 1px;
+        }
+        
+        /* نمط مميز لعناوين الفئات */
+        .premium-section-title {
+            font-family: 'Amiri', serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #fff6df, #d4af37, #b8860b);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            letter-spacing: -0.5px;
+        }
+
+        /* تأثيرات زجاجية */
+        .glass-panel {
+            background: rgba(15, 15, 15, 0.7);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        /* ========== أيقونات السوشيال ميديا ========== */
+        .social-icon-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(20, 20, 20, 0.9);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none !important;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .social-icon-circle i {
+            font-size: 1.2rem !important;
+            color: #d1d5db !important;
+            transition: all 0.3s ease;
+            z-index: 2;
+            position: relative;
+        }
+
+        .social-icon-circle:hover {
+            transform: translateY(-3px);
+            background: rgba(212, 175, 55, 0.1);
+            border-color: #d4af37;
+        }
+
+        .social-icon-circle:hover i.fa-instagram { color: #E4405F !important; }
+        .social-icon-circle:hover i.fa-tiktok { color: #ffffff !important; }
+        .social-icon-circle:hover i.fa-facebook-f { color: #1877F2 !important; }
+        .social-icon-circle:hover i.fa-whatsapp { color: #25D366 !important; }
+
+        /* ========== تنسيقات الفيديو ========== */
+        #intro-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+            opacity: 0.4;
+        }
+
+        /* حركات الظهور */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+
+        /* تأثير البطاقات مع لمسة ذهبية أنيقة */
+        .product-card-hover {
+            transition: all 0.4s ease;
+            background: linear-gradient(145deg, #0f0f0f 0%, #080808 100%);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .product-card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px rgba(212, 175, 55, 0.2);
+            border-color: rgba(212, 175, 55, 0.7);
+        }
+        .product-card-hover:hover .card-img {
+            transform: scale(1.08);
+        }
+
+        .card-img {
+            transition: transform 0.6s ease-in-out;
+        }
+
+        /* تخصيص شريط التمرير */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 4px; }
+
+        /* أزرار فاخرة بتدرج ذهبي */
+        .btn-premium {
+            background: linear-gradient(135deg, #e6c35c, #b8860b, #d4af37);
+            color: #000;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .btn-premium:hover {
+            background: linear-gradient(135deg, #f3d573, #d4af37, #e6b422);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+            transform: scale(1.02);
+            color: #000;
+        }
+
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* نافذة منبثقة */
+        @keyframes modalSlideIn {
+            from { opacity: 0; transform: translate(-50%, -60%); }
+            to { opacity: 1; transform: translate(-50%, -50%); }
+        }
+
+        #cart-modal > div:last-child,
+        #customer-data-modal > div:last-child {
+            animation: modalSlideIn 0.3s ease-out;
+        }
+
+        /* شارة السلة */
+        .cart-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: #d4af37;
+            color: black;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* تخصيص اختيار الحجم مع تدرج ذهبي */
+        .size-radio:checked + div {
+            background: linear-gradient(145deg, #d4af37, #b89628);
+            color: #000;
+            border-color: #ffdf80;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+            font-weight: bold;
+        }
+        
+        /* تنسيق خاص للقيم العطرية الرأسية كما في الصورة */
+        .vertical-badge {
+            writing-mode: horizontal-tb;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(8px);
+            border-right: 3px solid #d4af37;
+            padding: 6px 12px;
+            border-radius: 0 12px 12px 0;
+            font-weight: bold;
+        }
+        
+        /* أنيميشن دخول البطاقات */
+        .stagger-fade {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s forwards;
+        }
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body oncontextmenu="return false">
+
+    <!-- ========== LANDING PAGE ========== -->
+    <div id="landing-page" class="relative w-full h-screen flex flex-col justify-center items-center overflow-hidden">
+        <video id="intro-video" autoplay muted loop playsinline poster="https://placehold.co/1920x1080/050505/333333?text=3OBAYDA">
+            <source src="videos/OUD PERFUME.mp4" type="video/mp4">
+        </video>
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+
+        <div class="z-10 text-center px-4 max-w-4xl mx-auto mt-10">
+            <img src="https://i.postimg.cc/qvFFHMGJ/Whats-App-Image-2025-12-22-at-1-31-52-PM.jpg" alt="شعار عطور عبيدة" class="w-32 h-32 mx-auto mb-8 rounded-full border-2 border-[#d4af37] p-1 shadow-[0_0_30px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'">
+            
+            <h1 class="text-6xl md:text-9xl font-bold mb-4 font-classic gold-text tracking-widest leading-tight drop-shadow-2xl">
+                عطور عبيدة
+            </h1>
+            
+            <p class="text-lg md:text-2xl text-amber-100/90 mb-8 font-light tracking-widest uppercase">3OBAYDA PERFUME | الفخامة التي تترك أثراً</p>
+            
+            <div class="w-28 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-10"></div>
+            
+            <button onclick="enterSite()" class="btn-premium px-12 py-4 rounded-full text-lg md:text-xl font-bold tracking-widest shadow-xl flex items-center justify-center gap-3 mx-auto transition-all duration-300">
+                <span>تصفح المجموعة الفاخرة</span>
+                <i class="fas fa-arrow-left"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- ========== MAIN APP CONTAINER ========== -->
+    <div id="main-app" class="hidden min-h-screen">
+        
+        <!-- Header -->
+        <header class="sticky top-0 z-50 glass-panel border-b border-[#d4af37]/30">
+            <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+                <div class="flex items-center gap-4 cursor-pointer group" onclick="showCollection()">
+                    <img src="https://i.postimg.cc/qvFFHMGJ/Whats-App-Image-2025-12-22-at-1-31-52-PM.jpg" alt="شعار عبيدة" class="w-12 h-12 rounded-full border border-[#d4af37] group-hover:shadow-[0_0_15px_rgba(212,175,55,0.5)] transition" onerror="this.style.display='none'">
+                    <span class="text-2xl font-bold font-classic gold-text tracking-wider hidden sm:block">
+                        3OBAYDA PERFUME
+                    </span>
+                </div>
+                <div class="flex items-center gap-5">
+                    <button onclick="showCollection()" class="text-gray-300 hover:text-[#d4af37] flex items-center gap-2 transition text-sm sm:text-base font-semibold">
+                        <i class="fas fa-th-large"></i> <span class="hidden sm:inline">المجموعة</span>
+                    </button>
+                    <div class="w-px h-6 bg-gray-700"></div>
+                    <button onclick="showCart()" class="relative text-gray-300 hover:text-[#d4af37] transition p-1">
+                        <i class="fas fa-shopping-bag text-2xl"></i>
+                        <span id="cart-count" class="cart-badge hidden">0</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Collection View -->
+        <section id="collection-view" class="container mx-auto px-4 py-16 fade-in">
+            <div class="text-center mb-16">
+                <h2 class="premium-section-title mb-4">التشكيلة العطرية</h2>
+                <div class="w-24 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto font-light">اكتشف مجموعتنا المختارة بعناية من أرقى العطور التي تعكس شخصيتك وتترك انطباعاً لا يُنسى.</p>
+            </div>
+
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Products will be rendered here -->
+            </div>
+        </section>
+
+        <!-- Product Detail View -->
+        <section id="product-view" class="hidden container mx-auto px-4 py-12 fade-in">
+            <button onclick="showCollection()" class="mb-8 inline-flex items-center text-gray-400 hover:text-[#d4af37] transition text-lg group">
+                <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition"></i> العودة للمجموعة
+            </button>
+
+            <div class="glass-panel rounded-3xl p-6 md:p-10 border border-[#d4af37]/30 shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    
+                    <!-- Image Gallery -->
+                    <div class="w-full h-[400px] md:h-[500px] rounded-2xl overflow-hidden bg-[#0a0a0a] relative group flex items-center justify-center border border-gray-800">
+                        <img id="detail-img" src="" alt="Product" class="w-full h-full object-contain p-6 transform transition duration-500 hover:scale-[1.05] cursor-pointer" onclick="toggleProductImage()" onerror="this.onerror=null;this.src='https://placehold.co/400x400/1e1e1e/d4af37?text=3OBAYDA'">
+                        
+                        <!-- Navigation Arrows -->
+                        <div class="absolute inset-0 flex items-center justify-between px-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                            <button onclick="nextImage(event)" class="pointer-events-auto bg-black/70 hover:bg-[#d4af37] text-white hover:text-black w-12 h-12 rounded-full flex items-center justify-center backdrop-blur-sm transition-all"><i class="fas fa-chevron-right"></i></button>
+                            <button onclick="prevImage(event)" class="pointer-events-auto bg-black/70 hover:bg-[#d4af37] text-white hover:text-black w-12 h-12 rounded-full flex items-center justify-center backdrop-blur-sm transition-all"><i class="fas fa-chevron-left"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="flex flex-col h-full justify-center">
+                        <span id="detail-category" class="text-[#d4af37] text-sm font-bold tracking-widest mb-2 border-r-2 border-[#d4af37] pr-3"></span>
+                        <h2 id="detail-title" class="text-4xl md:text-6xl font-classic gold-text mb-6 leading-tight"></h2>
+                        
+                        <div class="space-y-6 mb-8">
+                            <div>
+                                <h3 class="text-amber-200/70 text-sm uppercase tracking-wider mb-2 flex items-center gap-2"><i class="fas fa-leaf text-[#d4af37]"></i> النوتات العطرية</h3>
+                                <p id="detail-ingredients" class="text-white text-lg font-medium leading-relaxed"></p>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-4 bg-black/60 rounded-xl border border-gray-800 backdrop-blur-sm">
+                                    <h3 class="text-gray-400 text-sm mb-1"><i class="fas fa-wind ml-1"></i> الفوحان</h3>
+                                    <p id="detail-sillage" class="text-[#d4af37] font-bold text-lg"></p>
+                                </div>
+                                <div class="p-4 bg-black/60 rounded-xl border border-gray-800 backdrop-blur-sm">
+                                    <h3 class="text-gray-400 text-sm mb-1"><i class="fas fa-hourglass-half ml-1"></i> الثبات</h3>
+                                    <p id="detail-longevity" class="text-[#d4af37] font-bold text-lg"></p>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-amber-200/70 text-sm uppercase tracking-wider mb-2">الوصف</h3>
+                                <p id="detail-desc" class="text-gray-300 leading-relaxed text-base"></p>
+                            </div>
+                        </div>
+
+                        <!-- Size Selector -->
+                        <div class="mb-8">
+                            <h3 class="text-white font-bold mb-4 flex items-center gap-2"><i class="fas fa-fill-drip text-[#d4af37]"></i> الحجم (مل)</h3>
+                            <div class="flex flex-wrap gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="size" value="10" class="peer sr-only size-radio" onchange="updateDetailPrice(10)">
+                                    <div class="px-5 py-3 border border-gray-700 rounded-lg text-gray-300 transition text-center min-w-[80px] hover:border-[#d4af37]">
+                                        <div class="font-bold">10 مل</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="size" value="30" class="peer sr-only size-radio" onchange="updateDetailPrice(30)">
+                                    <div class="px-5 py-3 border border-gray-700 rounded-lg text-gray-300 transition text-center min-w-[80px] hover:border-[#d4af37]">
+                                        <div class="font-bold">30 مل</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="size" value="50" class="peer sr-only size-radio" onchange="updateDetailPrice(50)" checked>
+                                    <div class="px-5 py-3 border border-gray-700 rounded-lg text-gray-300 transition text-center min-w-[80px] hover:border-[#d4af37]">
+                                        <div class="font-bold">50 مل</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="size" value="100" class="peer sr-only size-radio" onchange="updateDetailPrice(100)">
+                                    <div class="px-5 py-3 border border-gray-700 rounded-lg text-gray-300 transition text-center min-w-[80px] hover:border-[#d4af37]">
+                                        <div class="font-bold">100 مل</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Price & Add to Cart -->
+                        <div class="flex flex-col sm:flex-row items-center justify-between pt-6 border-t border-gray-800 gap-6">
+                            <div class="flex flex-col">
+                                <span class="text-gray-500 text-sm mb-1">السعر</span>
+                                <div class="flex items-baseline gap-2">
+                                    <span id="detail-price" class="text-4xl font-extrabold text-white">0</span>
+                                    <span class="text-[#d4af37] font-bold text-xl">ج.م</span>
+                                </div>
+                            </div>
+                            <button onclick="addToCart()" class="w-full sm:w-auto btn-premium py-4 px-10 rounded-xl shadow-lg flex items-center justify-center gap-3 text-black font-bold transition-all">
+                                <i class="fas fa-shopping-bag"></i> أضف إلى السلة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Modal & Customer Data Modal -->
+        <div id="cart-modal" class="fixed inset-0 z-[100] hidden">
+            <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeCart()"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-xl p-4">
+                <div class="bg-[#0f0f0f] rounded-2xl p-6 relative border border-gray-800 max-h-[85vh] flex flex-col shadow-2xl">
+                    <div class="flex justify-between items-center mb-6 pb-4 border-b border-gray-800">
+                        <h3 class="text-2xl font-classic gold-text"><i class="fas fa-shopping-cart ml-2"></i>سلة المشتريات</h3>
+                        <button onclick="closeCart()" class="text-gray-500 hover:text-white transition w-8 h-8 rounded-full bg-gray-900 flex items-center justify-center">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    
+                    <div id="cart-items" class="space-y-4 mb-6 overflow-y-auto flex-1 pr-2"></div>
+                    
+                    <div id="empty-cart-message" class="text-center py-12 text-gray-500 hidden flex-1 flex flex-col justify-center items-center">
+                        <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-shopping-bag text-3xl text-gray-600"></i>
+                        </div>
+                        <p class="text-lg">سلة المشتريات فارغة</p>
+                    </div>
+                    
+                    <div id="cart-footer" class="border-t border-gray-800 pt-6 mt-auto">
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-gray-400">الإجمالي الكلي</span>
+                            <div class="text-left">
+                                <span id="cart-total" class="text-3xl font-bold text-white">0</span>
+                                <span class="text-[#d4af37] text-sm ml-1">ج.م</span>
+                            </div>
+                        </div>
+                        <button onclick="openCustomerDataModal()" class="w-full btn-premium py-4 rounded-xl flex justify-center items-center gap-2 text-lg font-bold">
+                            متابعة الطلب <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="customer-data-modal" class="fixed inset-0 z-[101] hidden">
+            <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeCustomerDataModal()"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-md p-4">
+                <div class="bg-[#0f0f0f] rounded-2xl p-8 relative border border-gray-800 shadow-2xl">
+                    <button onclick="closeCustomerDataModal()" class="absolute top-4 left-4 text-gray-500 hover:text-white transition w-8 h-8 rounded-full bg-gray-900 flex items-center justify-center">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    
+                    <h3 class="text-2xl font-classic gold-text text-center mb-2">بيانات التوصيل</h3>
+                    <p class="text-center text-gray-500 text-sm mb-8">يرجى إدخال بياناتك لتأكيد الطلب</p>
+                    
+                    <div class="space-y-5">
+                        <div>
+                            <label class="block text-gray-400 text-sm mb-2">الاسم بالكامل</label>
+                            <input type="text" id="modal-cust-name" class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg p-3 text-white focus:border-[#d4af37] focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm mb-2">رقم الهاتف (واتساب)</label>
+                            <input type="tel" id="modal-cust-phone" class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg p-3 text-white focus:border-[#d4af37] focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm mb-2">العنوان بالتفصيل</label>
+                            <textarea id="modal-cust-address" rows="3" class="w-full bg-[#1a1a1a] border border-gray-700 rounded-lg p-3 text-white focus:border-[#d4af37] focus:outline-none transition"></textarea>
+                        </div>
+                        
+                        <div class="bg-[#1a1a1a] p-4 rounded-lg flex justify-between items-center border border-gray-800 mt-2">
+                            <span class="text-gray-400 text-sm">الإجمالي</span>
+                            <span class="text-xl font-bold text-white"><span id="modal-cart-total">0</span> <span class="text-[#d4af37] text-sm">ج.م</span></span>
+                        </div>
+                        
+                        <button onclick="submitOrderWithCustomerData()" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-bold py-4 rounded-lg flex justify-center items-center gap-2 mt-4 transition shadow-lg">
+                            <i class="fab fa-whatsapp text-2xl"></i> تأكيد وإرسال الطلب
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="notification-modal" class="fixed bottom-5 right-5 z-[102] hidden transform transition-all duration-300 translate-y-10 opacity-0">
+            <div class="bg-gray-900 border border-[#d4af37]/50 shadow-2xl rounded-lg px-6 py-4 flex items-center gap-4 min-w-[300px]">
+                <div class="w-10 h-10 rounded-full bg-[#d4af37]/20 flex items-center justify-center">
+                    <i class="fas fa-check text-[#d4af37]"></i>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm">تم التحديث</h4>
+                    <p id="notification-message" class="text-gray-400 text-xs mt-1"></p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-24 pt-12 pb-8 border-t border-gray-900 bg-[#050505]">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col items-center justify-center text-center">
+                    <img src="https://i.postimg.cc/qvFFHMGJ/Whats-App-Image-2025-12-22-at-1-31-52-PM.jpg" alt="شعار" class="w-16 h-16 rounded-full border border-gray-800 mb-6 opacity-80 grayscale hover:grayscale-0 transition duration-500">
+                    <h3 class="text-2xl font-classic gold-text mb-2">3OBAYDA PERFUME</h3>
+                    <p class="text-gray-500 text-sm max-w-md mb-8">نصنع الذكريات في زجاجة، تشكيلة من أرقى العطور التي تعبر عن هويتك.</p>
+                    
+                    <div class="flex justify-center gap-4 mb-8">
+                        <a href="https://www.instagram.com/3obayda_perfume" target="_blank" class="social-icon-circle"><i class="fab fa-instagram"></i></a>
+                        <a href="https://tiktok.com/@3obayda_perfumes" target="_blank" class="social-icon-circle"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.facebook.com/share/1CzfubVy94/" target="_blank" class="social-icon-circle"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/201158699705" target="_blank" class="social-icon-circle"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <div class="w-full border-t border-gray-900 pt-8 flex justify-center">
+                        <p class="text-gray-600 text-xs">جميع الحقوق محفوظة &copy; 2026 عطور عبيدة</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <audio id="cart-sound" preload="auto" style="display:none"><source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg"></audio>
+
+    <script>
+        // جميع الأسعار تم تعديلها بناءً على الطلب:
+        // 10مل و 30مل => زيادة 25 جنيهاً
+        // 50مل و 100مل => زيادة 50 جنيهاً
+        const products = [
+            {"id":1,"name":"دخان القهوه","img":"https://i.postimg.cc/t4qtBZtp/Whats-App-Image-2025-12-31-at-1-42-39-AM.jpg","secondImg":"https://i.postimg.cc/Hs49045s/Whats-App-Image-2025-12-31-at-1-42-39-AM-(1).jpg","ingredients":"قهوه، توت، كرز، فلفل اسود، قرفه، هيل، فانيليا، عود ملكي، مسك ابيض","desc":"عطر شتوي يجمع بين دفء القهوة وفخامة العود مع لمسات فاكهية خفيفة، مثالي للمناسبات الخاصة.","category":"للجنسين","sillage":"قوي ومميز (3-4 ساعات)","longevity":"يدوم طويلاً (8-10 ساعات)","prices":{"10":75,"30":325,"50":500,"100":700}},
+            {"id":2,"name":"عطر رمال","img":"https://i.postimg.cc/xjPXtss7/Whats-App-Image-2025-12-31-at-2-08-23-AM.jpg","secondImg":"https://i.postimg.cc/155fTpTW/Whats-App-Image-2025-12-31-at-2-08-28-AM.jpg","ingredients":"زعفران، فلفل وردي، حمضيات، ورد، صندل، عنبر، عود ملكي","desc":"رِمَال.. عطر رجالي فاخر يجسد الأصالة والقوة، مزيج رائع بين التوابل والأخشاب الثمينة.","category":"رجالي","sillage":"شديد الانتشار (4-5 ساعات)","longevity":"ثبات استثنائي (10-12 ساعة)","prices":{"10":100,"30":375,"50":600,"100":850}},
+            {"id":3,"name":"ضَـىّ","img":"https://i.postimg.cc/pLKbJSCd/Whats-App-Image-2025-12-31-at-1-56-09-PM.jpg","secondImg":"https://i.postimg.cc/8zLQmY4f/Whats-App-Image-2025-12-31-at-2-29-37-AM.jpg","ingredients":"فاكهه استوائيه، تفاح، زهور، مسك، باتشولي، صندل، عنبر","desc":"عطر شرقي فاكهي فاخر يمنحك شعوراً بالحيوية والأناقة في آن واحد.","category":"للجنسين","sillage":"معتدل إلى قوي (3-4 ساعات)","longevity":"ممتاز (8-10 ساعات)","prices":{"10":75,"30":325,"50":500,"100":700}},
+            {"id":4,"name":"لَـيْث","img":"https://i.postimg.cc/wv1dLjbr/Whats-App-Image-2025-12-31-at-2-48-28-AM.jpg","secondImg":"https://i.postimg.cc/C1RVkx69/Whats-App-Image-2025-12-31-at-2-48-29-AM.jpg","ingredients":"جوزه الطيب، قرفه، حبهان، جريب فروت، لافندر، خشب الصندل","desc":"لَـيْث.. عطر رجالي فخم يعبر عن الشخصية القيادية الجريئة بتركيبة خشبية متبلة.","category":"رجالي","sillage":"قوي وملحوظ (4-5 ساعات)","longevity":"يدوم طويلاً (أكثر من 12 ساعة)","prices":{"10":75,"30":375,"50":600,"100":850}},
+            {"id":5,"name":"مَـزَاچ","img":"https://i.postimg.cc/TYqByb3V/Whats-App-Image-2025-12-31-at-3-05-13-AM.jpg","secondImg":"https://i.postimg.cc/hPbNJmtx/Whats-App-Image-2025-12-31-at-3-05-12-AM.jpg","ingredients":"اعشاب خضراء، عنبر، راتنجات، خشب، تبغ، عود","desc":"مزاج عطر رجالي غامض وفخم، توليفة معقدة لمن يبحث عن التميز والاختلاف.","category":"رجالي","sillage":"شديد الانتشار (أكثر من 5 ساعات)","longevity":"ثبات أسطوري (أكثر من 24 ساعة)","prices":{"10":125,"30":425,"50":650,"100":950}},
+            {"id":6,"name":"مُـغَـامِـر","img":"https://i.postimg.cc/D0CsD5cP/Whats-App-Image-2025-12-31-at-3-47-08-AM.jpg","secondImg":"https://i.postimg.cc/8cyW3wbR/Whats-App-Image-2025-12-31-at-2-03-04-PM.jpg","ingredients":"زنجبيل، اخشاب، كراميل، فانيلا، عنبر","desc":"مُـغَـامِـر.. عطر شتوي رجالي يجمع بين الحيوية والدفء لتجربة عطرية مثيرة.","category":"رجالي","sillage":"جيد (3 ساعات)","longevity":"ممتاز (8-10 ساعات)","prices":{"10":75,"30":325,"50":500,"100":700}},
+            {"id":7,"name":"لَـهِـيب","img":"https://i.postimg.cc/h43fkJBG/Whats-App-Image-2025-12-31-at-3-58-30-AM.jpg","secondImg":"https://i.postimg.cc/1RYfkgQ3/Whats-App-Image-2025-12-31-at-3-58-30-AM-(1).jpg","ingredients":"فلفل وردى، هيل، لافندر، كستناء، فانيلا، عنبر","desc":"عطر عصري شتوي دافئ يغمرك بشعور من الراحة والجاذبية.","category":"للجنسين","sillage":"قوي ومميز (4-5 ساعات)","longevity":"يدوم طويلاً (10 ساعات)","prices":{"10":75,"30":325,"50":550,"100":800}},
+            {"id":8,"name":"وِدّ","img":"https://i.postimg.cc/MTLqFQQj/Whats-App-Image-2025-12-31-at-4-07-05-AM-(1).jpg","secondImg":"https://i.postimg.cc/gj6mF2Vj/Whats-App-Image-2025-12-31-at-4-07-05-AM.jpg","ingredients":"كرز، فلفل، خمرة، قرفة، فانيلا، عود، مسك","desc":"عطر مستوحى من الفخامة، مزيج حلو ومتبل يترك أثراً سحرياً.","category":"للجنسين","sillage":"جذاب (3-5 ساعات)","longevity":"ثبات ممتاز (10-12 ساعة)","prices":{"10":75,"30":325,"50":550,"100":800}},
+            {"id":9,"name":"حليب الذهب","img":"https://i.postimg.cc/VsBMHdPC/Whats-App-Image-2026-03-05-at-8-25-25-PM.jpg","secondImg":"https://i.postimg.cc/G3JYSHns/Whats-App-Image-2026-03-05-at-8-25-24-PM.jpg","ingredients":"حليب كريمي، كراميل، فانيليا، عنبر، عود ملكي","desc":"عطر دافئ فاخر يغمرك بالنعومة والرقي مع لمسات من العود الملكي.","category":"للجنسين","sillage":"ناعم وملحوظ (3-4 ساعات)","longevity":"ممتاز (8-10 ساعات)","prices":{"10":75,"30":325,"50":530,"100":680}},
+            {"id":10,"name":"الكاكاو الملكي","img":"https://i.postimg.cc/bJ2sppgY/Whats-App-Image-2026-03-06-at-1-16-57-AM.jpg","secondImg":"https://i.postimg.cc/nVBCWVM7/Whats-App-Image-2026-03-06-at-1-16-57-AM.jpg","ingredients":"كاكاو، كراميل، فانيليا، قهوة، عود ملكي","desc":"عطر فخم ودافئ لمحبي الروائح الغورماند العميقة الممزوجة بأصالة العود.","category":"للجنسين","sillage":"قوي وجذاب (4-5 ساعات)","longevity":"ثبات عالي (10-12 ساعة)","prices":{"10":100,"30":325,"50":480,"100":650}}
+        ];
+        
+        let currentProduct = null, selectedSize = 50, selectedPrice = 400, currentImageIndex = 0, cart = [];
+        let notificationTimeout;
+        function showNotification(msg) { 
+            let n = document.getElementById('notification-modal'); 
+            document.getElementById('notification-message').innerText = msg; 
+            n.classList.remove('hidden'); 
+            setTimeout(() => n.classList.remove('translate-y-10', 'opacity-0'), 10);
+            clearTimeout(notificationTimeout);
+            notificationTimeout = setTimeout(() => {
+                n.classList.add('translate-y-10', 'opacity-0');
+                setTimeout(() => n.classList.add('hidden'), 300);
+            }, 3000);
+        }
+        function playCartSound() { let a = document.getElementById('cart-sound'); a.volume = 0.5; a.play().catch(e=>null);}
+        function updateCartBadge() { let total = cart.reduce((s,i)=>s+i.quantity,0); let b = document.getElementById('cart-count'); if(total>0){ b.classList.remove('hidden'); b.innerText=total;} else b.classList.add('hidden');}
+        function addToCart() { if(!currentProduct) return; let ex=cart.find(i=>i.productId===currentProduct.id&&i.size===selectedSize); if(ex){ ex.quantity++; showNotification(`تم زيادة كمية ${currentProduct.name} في السلة`); } else { cart.push({productId:currentProduct.id,name:currentProduct.name,size:selectedSize,price:selectedPrice,quantity:1,img:currentProduct.img}); showNotification(`تمت إضافة ${currentProduct.name} (${selectedSize} مل) للسلة`); } playCartSound(); updateCartBadge();}
+        function showCart() { let modal=document.getElementById('cart-modal'); let itemsDiv=document.getElementById('cart-items'); let emptyMsg=document.getElementById('empty-cart-message'); let footer=document.getElementById('cart-footer'); let totalSpan=document.getElementById('cart-total'); itemsDiv.innerHTML=''; if(cart.length===0){ emptyMsg.classList.remove('hidden'); footer.classList.add('hidden');} else{ emptyMsg.classList.add('hidden'); footer.classList.remove('hidden'); let total=0; cart.forEach((item,idx)=>{ let itemTotal=item.price*item.quantity; total+=itemTotal; let el=document.createElement('div'); el.className='bg-[#141414] border border-gray-800 p-4 rounded-xl flex items-center gap-4'; el.innerHTML=`<div class="bg-black rounded-lg p-2 h-20 w-20 flex-shrink-0 flex items-center justify-center"><img src="${item.img}" class="max-h-full max-w-full object-contain"></div><div class="flex-1"><h4 class="text-white font-bold text-lg">${item.name}</h4><p class="text-gray-400 text-sm mb-2">${item.size} مل - <span class="text-[#d4af37]">${item.price} ج.م</span></p><div class="flex items-center justify-between"><div class="flex items-center gap-3 bg-black rounded-lg px-2 py-1 border border-gray-800"><button onclick="updateCartItemQuantity(${idx}, -1)" class="w-6 h-6 flex items-center justify-center text-gray-400 hover:text-white"><i class="fas fa-minus text-xs"></i></button><span class="text-white font-bold w-4 text-center">${item.quantity}</span><button onclick="updateCartItemQuantity(${idx}, 1)" class="w-6 h-6 flex items-center justify-center text-gray-400 hover:text-white"><i class="fas fa-plus text-xs"></i></button></div><span class="text-white font-bold">${itemTotal.toLocaleString('ar-EG')} ج.م</span></div></div><button onclick="removeFromCart(${idx})" class="text-gray-600 hover:text-red-500 transition self-start p-2"><i class="fas fa-trash-alt"></i></button>`; itemsDiv.appendChild(el);}); totalSpan.innerText=total.toLocaleString('ar-EG');} modal.classList.remove('hidden');}
+        function updateCartItemQuantity(i,d){ if(cart[i]){ let q=cart[i].quantity+d; if(q<=0) removeFromCart(i); else{ cart[i].quantity=q; updateCartBadge(); showCart();}}}
+        function removeFromCart(i){ cart.splice(i,1); updateCartBadge(); showCart();}
+        function closeCart(){ document.getElementById('cart-modal').classList.add('hidden');}
+        function openCustomerDataModal(){ if(cart.length===0) return; let total=cart.reduce((s,i)=>s+i.price*i.quantity,0); document.getElementById('modal-cart-total').innerText=total.toLocaleString('ar-EG'); closeCart(); document.getElementById('customer-data-modal').classList.remove('hidden');}
+        function closeCustomerDataModal(){ document.getElementById('customer-data-modal').classList.add('hidden');}
+        function submitOrderWithCustomerData(){ let n=document.getElementById('modal-cust-name').value.trim(); let p=document.getElementById('modal-cust-phone').value.trim(); let a=document.getElementById('modal-cust-address').value.trim(); if(!n||!p||!a){ alert("يرجى إكمال جميع البيانات المطلوبة"); return;} if(!/^01[0125][0-9]{8}$/.test(p)){ alert("يرجى إدخال رقم هاتف مصري صحيح"); return;} let total=cart.reduce((s,i)=>s+i.price*i.quantity,0); let msg=`✨ *طلب جديد من عطور عبيدة* ✨\n\n📋 *التفاصيل:*\n`; cart.forEach(i=>{ msg+=`▪️ ${i.name} (${i.size} مل)\n   الكمية: ${i.quantity} | السعر: ${i.price*i.quantity} ج.م\n`;}); msg+=`\n💰 *الإجمالي الكلي:* ${total} ج.م\n\n👤 *بيانات العميل:*\nالاسم: ${n}\nالهاتف: ${p}\nالعنوان: ${a}\n\nشكراً لاختياركم عطور عبيدة 🖤`; window.open(`https://wa.me/201158699705?text=${encodeURIComponent(msg)}`,'_blank'); cart=[]; updateCartBadge(); closeCustomerDataModal(); document.getElementById('modal-cust-name').value=''; document.getElementById('modal-cust-phone').value=''; document.getElementById('modal-cust-address').value=''; showNotification("تم تحويلك للواتساب لإرسال الطلب بنجاح");}
+        function enterSite(){ document.getElementById('landing-page').style.display='none'; document.getElementById('main-app').classList.remove('hidden'); renderProducts(); window.scrollTo(0,0);}
+        function showCollection(){ document.getElementById('product-view').classList.add('hidden'); document.getElementById('collection-view').classList.remove('hidden'); window.scrollTo(0,0);}
+        function renderProducts(){ let grid=document.getElementById('products-grid'); if(grid.children.length) return; products.forEach(p=>{ let card=document.createElement('div'); card.className='product-card-hover rounded-2xl overflow-hidden cursor-pointer relative flex flex-col h-full transition-all duration-300'; card.onclick=()=>openProduct(p.id); card.innerHTML=`<div class="h-64 overflow-hidden bg-[#0a0a0a] flex items-center justify-center relative p-6"><img src="${p.img}" class="card-img h-full w-auto object-contain drop-shadow-2xl"><span class="absolute top-3 right-3 text-xs font-bold bg-black/60 text-amber-300 px-3 py-1 rounded-full border border-amber-500/40 backdrop-blur-md">${p.category}</span></div><div class="p-6 flex flex-col flex-1 border-t border-[#d4af37]/20"><h3 class="text-2xl font-classic text-white mb-2">${p.name}</h3><p class="text-sm text-gray-400 line-clamp-2 mb-4 flex-1">${p.ingredients}</p><div class="flex items-end justify-between mt-auto pt-4 border-t border-gray-800"><div><span class="block text-xs text-gray-500 mb-1">يبدأ من</span><p class="text-2xl font-extrabold text-[#d4af37]">${p.prices[50]} <span class="text-sm font-normal">ج.م</span></p></div><div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white group-hover:bg-[#d4af37] group-hover:text-black transition duration-300"><i class="fas fa-arrow-left"></i></div></div></div>`; grid.appendChild(card);});}
+        function openProduct(id){ currentProduct=products.find(p=>p.id===id); selectedSize=50; currentImageIndex=0; updateDetailPrice(50); document.getElementById('detail-img').src=currentProduct.img; document.getElementById('detail-category').innerText=currentProduct.category; document.getElementById('detail-title').innerText=currentProduct.name; document.getElementById('detail-ingredients').innerText=currentProduct.ingredients; document.getElementById('detail-sillage').innerText=currentProduct.sillage; document.getElementById('detail-longevity').innerText=currentProduct.longevity; document.getElementById('detail-desc').innerText=currentProduct.desc; showCollection(); document.getElementById('product-view').classList.remove('hidden'); document.getElementById('collection-view').classList.add('hidden'); window.scrollTo(0,0);}
+        function toggleProductImage(){ if(currentProduct?.secondImg){ let img=document.getElementById('detail-img'); img.style.opacity=0.5; setTimeout(()=>{ img.src=(currentImageIndex===0?currentProduct.secondImg:currentProduct.img); currentImageIndex=1-currentImageIndex; img.style.opacity=1; },150);} }
+        function nextImage(e){ if(e) e.stopPropagation(); toggleProductImage();}
+        function prevImage(e){ if(e) e.stopPropagation(); toggleProductImage();}
+        function updateDetailPrice(size){ selectedSize=size; if(currentProduct){ selectedPrice=currentProduct.prices[size]; let priceEl=document.getElementById('detail-price'); priceEl.style.opacity=0; setTimeout(()=>{ priceEl.innerText=selectedPrice.toLocaleString('ar-EG'); priceEl.style.opacity=1; },150); let radios=document.getElementsByName('size'); for(let r of radios){ if(parseInt(r.value)===size) r.checked=true; } } }
+        document.onkeydown=function(e){ if(e.keyCode==123||(e.ctrlKey&&e.shiftKey&&e.keyCode==73)||(e.ctrlKey&&e.keyCode==85)) return false; };
+        document.addEventListener('contextmenu',e=>e.preventDefault());
+        document.addEventListener('dragstart',function(e){ if(e.target.nodeName.toUpperCase()=="IMG") e.preventDefault();});
+    </script>
+</body>
+</html>
